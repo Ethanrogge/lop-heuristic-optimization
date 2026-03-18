@@ -1,0 +1,17 @@
+#build
+*.o
+*.out
+lop
+
+#data
+raw.csv
+raw.data.txt
+summary_*.csv
+wilcoxon_*.csv
+
+# R
+.Rhistory
+.RData
+
+# OS
+.DS_Store
